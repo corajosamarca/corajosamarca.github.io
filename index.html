@@ -100,6 +100,14 @@ nav .btn { padding: .6rem 1.3rem; }
 .row > * { min-width: 0; }
 @media (max-width: 860px) { .row { grid-template-columns: 1fr; gap: .5rem; } }
 
+/* precio */
+.price { margin-top: 2.5rem; max-width: 32rem; padding: 1.5rem; border: 1px solid var(--accent); border-radius: .9rem; background: var(--surface); display: grid; gap: .75rem; justify-items: start; }
+.price h3 { font-size: 1.9rem; }
+.price .label { font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+.price .amount { font-family: var(--display); font-size: 2.8rem; font-weight: 600; line-height: 1; }
+.price s { font-size: 1.5rem; color: var(--muted); margin-right: .6rem; }
+.price p { color: var(--muted); }
+
 /* sobre nosotras */
 .about { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
 .about > * { min-width: 0; }
@@ -260,6 +268,13 @@ html { scroll-behavior: smooth; }
             <li>Si quieres que publiquemos por ti, se cotiza aparte</li>
           </ul>
         </div>
+      </div>
+      <div class="price">
+        <span class="label">Precio de lanzamiento</span>
+        <h3>Plan Semilla</h3>
+        <div class="amount"><s>$220.000</s>$190.000</div>
+        <p>Incluye las etapas Conocer y Orientar. Los planes Marca y Despegue los cotizamos conversando.</p>
+        <a class="btn" href="#contacto">Cuéntanos tu idea</a>
       </div>
     </div>
   </section>
