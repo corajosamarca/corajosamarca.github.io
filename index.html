@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corajosa · Marca, Estrategia e Identidad</title>
+<meta name="description" content="Consultora de marcas y negocios para emprendedoras. Método CORA: de tu idea a una marca lista para salir al mundo. Santiago de Chile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: sitio de una página, alineado a la izquierda, con una banda burdeos para "cómo lo hacemos" */
+:root {
+  --bg: #F7E7E3;        /* Empolvado */
+  --surface: #FFF8F6;
+  --fg: #3A0018;
+  --muted: #7A4A58;
+  --line: #E6CBC8;
+  --accent: #A00050;    /* Frambuesa */
+  --accent-ink: #FFFFFF;
+  --band: #78002F;      /* Burdeos */
+  --on-band: #F7E7E3;
+  --band-accent: #F4C9C9; /* Rosa */
+  --display: "Cormorant Garamond", Georgia, serif;
+  --text: "Jost", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #22000F; --surface: #33001A; --fg: #F7E7E3; --muted: #D9B3BC; --line: #5A1A36;
+    --accent: #F4C9C9; --accent-ink: #4A0020; --band: #5A0023; --on-band: #F7E7E3; --band-accent: #F4C9C9;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #22000F; --surface: #33001A; --fg: #F7E7E3; --muted: #D9B3BC; --line: #5A1A36;
+  --accent: #F4C9C9; --accent-ink: #4A0020; --band: #5A0023; --on-band: #F7E7E3; --band-accent: #F4C9C9;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--text); font-weight: 300; font-size: 1.0625rem; line-height: 1.65; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .02em; line-height: 1.05; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.wrap { max-width: 68rem; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+.eyebrow { font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 500; color: var(--accent); margin-bottom: 1rem; }
+h2 { font-size: clamp(2.1rem, 5vw, 3.4rem); margin-bottom: 1.25rem; }
+.lead { max-width: 40rem; color: var(--muted); font-size: 1.15rem; }
+
+/* header */
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+.logo { font-weight: 300; letter-spacing: .32em; font-size: 1.15rem; text-decoration: none; display: inline-flex; flex-direction: column; gap: .2rem; }
+.logo b { font-weight: 400; color: var(--accent); }
+.logo small { font-size: .55rem; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); font-weight: 400; }
+nav { display: flex; align-items: center; gap: 1.75rem; font-size: .9rem; }
+nav a { text-decoration: none; }
+nav a:hover { color: var(--accent); }
+.btn { display: inline-block; background: var(--accent); color: var(--accent-ink); border: 0; padding: .9rem 1.8rem; font: 500 .95rem var(--text); letter-spacing: .06em; text-decoration: none; cursor: pointer; border-radius: 999px; }
+.btn:hover { filter: brightness(1.1); }
+nav .btn { padding: .6rem 1.3rem; }
+@media (max-width: 640px) { nav a:not(.btn) { display: none; } }
+
+/* hero */
+.hero { padding-block: clamp(2.5rem, 7vw, 5rem) clamp(3.5rem, 8vw, 6rem); }
+.hero h1 { font-size: clamp(2.9rem, 9vw, 6.2rem); max-width: 14ch; }
+.hero h1 em { font-style: normal; color: var(--accent); }
+.hero .lead { margin-top: 1.75rem; }
+.hero .actions { margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; }
+.link { font-weight: 500; letter-spacing: .04em; border-bottom: 1px solid var(--accent); text-decoration: none; padding-bottom: 2px; }
+
+/* qué hacemos */
+.layers { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.5rem, 3vw, 2.5rem); margin-top: 2.5rem; }
+.layer { border-top: 2px solid var(--accent); padding-top: 1.25rem; min-width: 0; }
+.layer h3 { font-size: 1.7rem; margin-bottom: .6rem; }
+.layer p { color: var(--muted); }
+@media (max-width: 760px) { .layers { grid-template-columns: 1fr; } }
+
+/* cómo lo hacemos */
+.band { background: var(--band); color: var(--on-band); }
+.band .eyebrow { color: var(--band-accent); }
+.band .lead { color: var(--on-band); opacity: .85; }
+.steps { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1.25rem, 2.5vw, 2rem); counter-reset: s; }
+.steps li { counter-increment: s; border-top: 1px solid color-mix(in srgb, var(--on-band) 35%, transparent); padding-top: 1.1rem; min-width: 0; }
+.steps li::before { content: counter(s); font-family: var(--display); font-size: 2.6rem; color: var(--band-accent); line-height: 1; display: block; margin-bottom: .6rem; }
+.steps h3 { font-size: 1.45rem; margin-bottom: .5rem; }
+.steps p { font-size: .98rem; opacity: .88; }
+.follow { margin-top: 2.5rem; max-width: 42rem; padding: 1.25rem 1.5rem; border: 1px solid color-mix(in srgb, var(--on-band) 35%, transparent); border-radius: .75rem; font-size: .98rem; }
+.follow b { font-weight: 500; color: var(--band-accent); }
+@media (max-width: 900px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+
+/* qué recibes */
+.deliver { margin-top: 2.5rem; display: grid; gap: 0; border-top: 1px solid var(--line); }
+.row { display: grid; grid-template-columns: 11rem 1fr 1.6fr; gap: 1rem 2rem; padding-block: 1.6rem; border-bottom: 1px solid var(--line); align-items: baseline; }
+.row .stage { font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+.row h3 { font-size: 1.7rem; }
+.row ul { margin: 0; padding-left: 1.1rem; color: var(--muted); }
+.row li { margin-bottom: .25rem; }
+.row > * { min-width: 0; }
+@media (max-width: 860px) { .row { grid-template-columns: 1fr; gap: .5rem; } }
+
+/* sobre nosotras */
+.about { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.about > * { min-width: 0; }
+.about p + p { margin-top: 1rem; }
+.about .quote { font-family: var(--display); font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.2; color: var(--accent); font-weight: 500; }
+@media (max-width: 760px) { .about { grid-template-columns: 1fr; } }
+
+/* contacto */
+.contact { background: var(--surface); }
+.contact .wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.contact .wrap > * { min-width: 0; }
+.contact .lead { margin-bottom: 1.5rem; }
+.ig { font-weight: 500; }
+form { display: grid; gap: 1.1rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+label { display: grid; gap: .4rem; font-size: .85rem; font-weight: 500; letter-spacing: .04em; }
+input, select, textarea { font: 300 1rem var(--text); color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: .6rem; padding: .8rem 1rem; width: 100%; }
+textarea { min-height: 8.5rem; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.err { color: var(--accent); font-size: .82rem; min-height: 1em; font-weight: 400; }
+.done { background: var(--bg); border: 1px solid var(--accent); border-radius: .9rem; padding: 1.5rem; display: grid; gap: 1rem; }
+.done h3 { font-size: 1.6rem; }
+.done pre { white-space: pre-wrap; word-break: break-word; font: 300 .95rem var(--text); margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: .6rem; padding: 1rem; }
+.done .btn { justify-self: start; }
+@media (max-width: 860px) { .contact .wrap { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .pair { grid-template-columns: 1fr; } }
+
+footer { padding-block: 2rem; font-size: .85rem; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Corajosa">
+      <span>C<b>O</b>R<b>Λ</b>J<b>O</b>S<b>Λ</b></span>
+      <small>Marca · Estrategia · Identidad</small>
+    </a>
+    <nav>
+      <a href="#que-hacemos">Qué hacemos</a>
+      <a href="#como">Cómo trabajamos</a>
+      <a href="#recibes">Qué recibes</a>
+      <a class="btn" href="#contacto">Conversemos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Consultora de marcas y negocios para emprendedoras</p>
+      <h1>Tu idea, hecha <em>marca</em>.</h1>
+      <p class="lead">Te acompañamos desde la idea en tu cabeza hasta un negocio listo para funcionar: qué vendes, a quién, a qué precio, cómo te ves y cómo sales a buscar clientas.</p>
+      <div class="actions">
+        <a class="btn" href="#contacto">Cuéntanos tu idea</a>
+        <a class="link" href="#como">Ver cómo trabajamos</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="que-hacemos">
+    <div class="wrap">
+      <p class="eyebrow">Qué hacemos</p>
+      <h2>Trabajamos tu negocio por dentro y por fuera</h2>
+      <p class="lead">Una marca bonita no se sostiene si el negocio no está pensado. Por eso cubrimos tres capas, en este orden.</p>
+      <div class="layers">
+        <div class="layer">
+          <h3>Negocio</h3>
+          <p>Qué vendes, a quién, a qué precio y cómo se sostiene. La estructura que convierte una idea en algo que puede funcionar.</p>
+        </div>
+        <div class="layer">
+          <h3>Marca</h3>
+          <p>Tu personalidad, lo que te hace diferente y cómo hablas. Lo que hace que te reconozcan y te recuerden.</p>
+        </div>
+        <div class="layer">
+          <h3>Identidad</h3>
+          <p>Logo, colores, tipografías y piezas para tus redes. Todo lo que se ve de tu marca, con coherencia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="como">
+    <div class="wrap">
+      <p class="eyebrow">Cómo lo hacemos</p>
+      <h2>Método CORA: un camino en cuatro etapas</h2>
+      <p class="lead">Partimos conociéndote a ti y a tu idea. Cada etapa termina con algo concreto en tus manos, y la siguiente se apoya en la anterior.</p>
+      <ol class="steps">
+        <li>
+          <h3>Conocer</h3>
+          <p>Conversamos y hacemos un diagnóstico de tu idea, de ti y de la clienta a la que quieres llegar.</p>
+        </li>
+        <li>
+          <h3>Orientar</h3>
+          <p>Ordenamos tu negocio: qué ofreces, a qué precio, tus números básicos y por dónde seguir.</p>
+        </li>
+        <li>
+          <h3>Redefinir</h3>
+          <p>Le damos forma a tu marca: personalidad, voz, logo, colores y piezas. Respetamos el nombre que ya traes si tiene sentido para ti.</p>
+        </li>
+        <li>
+          <h3>Avanzar</h3>
+          <p>Sales al mundo con un plan de acción para traer a tus primeras clientas, y 30 días de seguimiento.</p>
+        </li>
+      </ol>
+      <p class="follow"><b>Seguimiento.</b> No te entregamos un archivo y desaparecemos. En la etapa Avanzar nos reunimos los días 7, 15 y 30 para revisar cómo vas y ajustar lo que haga falta.</p>
+    </div>
+  </section>
+
+  <section id="recibes">
+    <div class="wrap">
+      <p class="eyebrow">Qué recibes</p>
+      <h2>Entregables claros, no solo conversación</h2>
+      <p class="lead">Cada etapa te deja algo concreto, listo para usar. Tú eliges hasta dónde llegar: <b>Semilla</b> (Conocer y Orientar), <b>Marca</b> (suma Redefinir) o <b>Despegue</b> (las cuatro etapas).</p>
+      <div class="deliver">
+        <div class="row">
+          <span class="stage">Etapa 1 · Conocer</span>
+          <h3>Diagnóstico CORA</h3>
+          <ul>
+            <li>Descubrimiento de tu idea</li>
+            <li>Diagnóstico de la idea</li>
+            <li>Tu clienta ideal</li>
+          </ul>
+        </div>
+        <div class="row">
+          <span class="stage">Etapa 2 · Orientar</span>
+          <h3>Plan estratégico CORA</h3>
+          <ul>
+            <li>Oferta inicial</li>
+            <li>Precio y números básicos</li>
+            <li>Hoja de ruta de 30 días</li>
+            <li>Moodboard visual simple, como primer vistazo</li>
+          </ul>
+        </div>
+        <div class="row">
+          <span class="stage">Etapa 3 · Redefinir</span>
+          <h3>Sistema de identidad CORA</h3>
+          <ul>
+            <li>Esencia, personalidad y diferenciación</li>
+            <li>Voz, tono y mensaje clave</li>
+            <li>Naming, si lo necesitas</li>
+            <li>Logo y sus versiones, paleta y tipografías</li>
+            <li>Plantillas básicas de Canva y mini guía de uso</li>
+          </ul>
+        </div>
+        <div class="row">
+          <span class="stage">Etapa 4 · Avanzar</span>
+          <h3>Plan de acción y seguimiento CORA</h3>
+          <ul>
+            <li>Plan de lanzamiento de 30 días</li>
+            <li>Redes listas y estrategia de contenido</li>
+            <li>Ruta para tus primeras clientas</li>
+            <li>Tablero de 3 números</li>
+            <li>3 sesiones de seguimiento</li>
+            <li>Si quieres que publiquemos por ti, se cotiza aparte</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotras" style="background: var(--surface);">
+    <div class="wrap about">
+      <div>
+        <p class="eyebrow">Quién está detrás</p>
+        <p class="quote">Corajosa es la semilla que se necesita para atreverse a comenzar.</p>
+      </div>
+      <div>
+        <p>Soy Nat, diseñadora publicitaria. Estudié diseño y publicidad, y llevo años creando nombres, logos e identidades visuales para marcas.</p>
+        <p>También he emprendido varias veces: tuve una florería-chocolatería, hice remodelaciones, campañas y una agencia. Sé lo que se siente dudar de una idea, querer que todo quede perfecto y quedarse sin partir.</p>
+        <p>Por eso Corajosa trabaja detrás de tu marca, en la estructura y la estrategia, y también en cómo se ve. Para que te atrevas y salgas lista.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Contacto</p>
+        <h2>Cuéntanos qué idea tienes</h2>
+        <p class="lead">Escríbenos unas líneas sobre tu proyecto y en qué etapa estás. Te respondemos para conversar cómo podemos ayudarte.</p>
+        <p>Instagram: <span class="ig">@corajosa.creatumarca</span><br>Santiago de Chile</p>
+      </div>
+      <div id="formbox">
+        <form id="f" novalidate>
+          <div class="pair">
+            <label for="nombre">Nombre
+              <input id="nombre" name="nombre" autocomplete="name" required>
+              <span class="err" id="e-nombre"></span>
+            </label>
+            <label for="email">Correo
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <span class="err" id="e-email"></span>
+            </label>
+          </div>
+          <label for="etapa">¿En qué etapa estás?
+            <select id="etapa" name="etapa">
+              <option>Tengo una idea y no sé por dónde partir</option>
+              <option>Ya empecé, pero necesito ordenar mi negocio</option>
+              <option>Necesito definir mi marca y mi identidad</option>
+              <option>Quiero lanzar y conseguir clientas</option>
+            </select>
+          </label>
+          <label for="mensaje">Cuéntanos de tu idea
+            <textarea id="mensaje" name="mensaje" required></textarea>
+            <span class="err" id="e-mensaje"></span>
+          </label>
+          <button class="btn" type="submit" style="justify-self:start">Preparar mi mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Corajosa · Marca, Estrategia e Identidad</span>
+    <span>Santiago de Chile</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var f = document.getElementById('f');
+  var box = document.getElementById('formbox');
+  function setErr(id, msg) { document.getElementById('e-' + id).textContent = msg; }
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var n = f.nombre.value.trim(), e = f.email.value.trim(), m = f.mensaje.value.trim();
+    var ok = true;
+    setErr('nombre', n ? '' : 'Escribe tu nombre.'); if (!n) ok = false;
+    var mailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+    setErr('email', mailOk ? '' : 'Escribe un correo válido, por ejemplo nombre@correo.cl.'); if (!mailOk) ok = false;
+    setErr('mensaje', m ? '' : 'Cuéntanos algo de tu idea.'); if (!m) ok = false;
+    if (!ok) return;
+    var texto = 'Hola Corajosa, soy ' + n + '.\nEtapa: ' + f.etapa.value + '.\n\n' + m + '\n\nMi correo: ' + e;
+    box.innerHTML = '';
+    var d = document.createElement('div'); d.className = 'done';
+    var h = document.createElement('h3'); h.textContent = 'Tu mensaje está listo';
+    var p = document.createElement('p'); p.textContent = 'Cópialo y envíalo por mensaje directo a @corajosa.creatumarca en Instagram. Así llega directo a Nat.';
+    var pre = document.createElement('pre'); pre.textContent = texto;
+    var b = document.createElement('button'); b.className = 'btn'; b.type = 'button'; b.textContent = 'Copiar mensaje';
+    b.addEventListener('click', function () {
+      function sel() { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selecciona y copia el texto'; }
+      try { navigator.clipboard.writeText(texto).then(function () { b.textContent = 'Copiado'; }, sel); } catch (x) { sel(); }
+    });
+    d.append(h, p, pre, b); box.appendChild(d);
+  });
+})();
+</script>
+
+</body></html>
